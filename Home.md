@@ -15,5 +15,5 @@ you may meet some problems as follows:
 solution: add Edge Source RW permission via: https://myaccess/identityiq/identityRequest/identityRequest.jsf#/requests
 ask your manager to help you join the Edge China Security Group: https://idweb.microsoft.com/IdentityManagement/default.aspx
 if still can not fix this problem, you can add
- ···   python $GOMACLIENTDIR/goma_ctl.py ensure_start ···
+```python $GOMACLIENTDIR/goma_ctl.py ensure_start```
 
