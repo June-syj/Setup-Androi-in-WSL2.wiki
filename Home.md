@@ -10,7 +10,7 @@ https://code.visualstudio.com/docs/remote/wsl
 
 
 you may meet some problems as follows:
-### 1.Setup Goma: ```python goma_ctl.py ensure_start```
+### 1. Setup Goma: ```python goma_ctl.py ensure_start```
 ![image](https://user-images.githubusercontent.com/80038054/180928230-f1bbca98-90ec-4095-a120-7522e998e4a8.png)  
 solution:   
   add Edge Source RW permission via: https://myaccess/identityiq/identityRequest/identityRequest.jsf#/requests  
@@ -18,6 +18,21 @@ solution:
   if still can not fix this problem, you can add```python $GOMACLIENTDIR/goma_ctl.py ensure_start``` to .bashrc(use code.bashrc can open it in vscode)
 ps: after doing all the things above, you run ```python goma_ctl.py ensure_start``` may still have the same problem, don't worry , only if you success when open ubuntu like this, you can move on to the next step.
 ![image](https://user-images.githubusercontent.com/80038054/180931141-0e3cbd40-9ea0-4ab5-bb43-6ce9b2b3d7b0.png)
+### 2. When you Build ```autoninja -C out/debug_x86_android android_apk_and_tests```
+error: code too large  
+solution: try ```gclient sync``` again.
+
+### 3. When start Andoid Studio
+![image](https://user-images.githubusercontent.com/80038054/180931701-f9f5ee44-eb1e-4ab2-afd2-a43630c7c34e.png)
+solution:  
+change ```sun.java2d.uiScale.enabled=false``` in idea.properties  
+add ```export GDK_SCALE=0.5 export GDK_DPI_SCALE=2``` to .bashrc
+
+### 4. Xlaunch error
+![image](https://user-images.githubusercontent.com/80038054/180932133-a2a6a0c7-f384-4161-8dc5-855d2c20449a.png)
+first allow the firewall to reach this app.  
+add ```export WSL_HOST_IP=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null` export DISPLAY=${WSL_HOST_IP}:0.0``` to .bashrc
+
 
 
  
