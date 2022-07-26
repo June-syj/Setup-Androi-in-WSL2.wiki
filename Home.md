@@ -32,7 +32,8 @@ add ```export GDK_SCALE=0.5``` ``` export GDK_DPI_SCALE=2``` to .bashrc
 ### 4. Xlaunch error
 ![image](https://user-images.githubusercontent.com/80038054/180932133-a2a6a0c7-f384-4161-8dc5-855d2c20449a.png)
 first allow the firewall to reach this app.  
-add ```export WSL_HOST_IP=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null` ``` ``` export DISPLAY=${WSL_HOST_IP}:0.0``` to .bashrc
+add ```export WSL_HOST_IP=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null` ```  
+ ``` export DISPLAY=${WSL_HOST_IP}:0.0``` to .bashrc
 
 
 
