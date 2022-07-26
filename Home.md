@@ -11,9 +11,9 @@ https://code.visualstudio.com/docs/remote/wsl
 
 you may meet some problems as follows:
 1.Setup Goma: python goma_ctl.py ensure_start
-![image](https://user-images.githubusercontent.com/80038054/180928230-f1bbca98-90ec-4095-a120-7522e998e4a8.png)
-solution: add Edge Source RW permission via: https://myaccess/identityiq/identityRequest/identityRequest.jsf#/requests
-ask your manager to help you join the Edge China Security Group: https://idweb.microsoft.com/IdentityManagement/default.aspx
+![image](https://user-images.githubusercontent.com/80038054/180928230-f1bbca98-90ec-4095-a120-7522e998e4a8.png)  
+solution: add Edge Source RW permission via: https://myaccess/identityiq/identityRequest/identityRequest.jsf#/requests  
+ask your manager to help you join the Edge China Security Group: https://idweb.microsoft.com/IdentityManagement/default.aspx  
 if still can not fix this problem, you can add
 ```python $GOMACLIENTDIR/goma_ctl.py ensure_start```
 
