@@ -16,8 +16,9 @@ solution:
   add Edge Source RW permission via: https://myaccess/identityiq/identityRequest/identityRequest.jsf#/requests  
   ask your manager to help you join the Edge China Security Group: https://idweb.microsoft.com/IdentityManagement/default.aspx  
   if still can not fix this problem, you can add```python $GOMACLIENTDIR/goma_ctl.py ensure_start``` to .bashrc(use code.bashrc can open it in vscode)
-ps: after doing all the things above, you run ```python goma_ctl.py ensure_start``` may still have the same problem, don't worry , only if you success when open ubuntu like this, you can move on to the next step.
-![image](https://user-images.githubusercontent.com/80038054/180931141-0e3cbd40-9ea0-4ab5-bb43-6ce9b2b3d7b0.png)
+ps: after doing all the things above, you run ```python goma_ctl.py ensure_start``` may still have the same problem, don't worry , only if you success when open ubuntu like this, you can move on to the next step.  
+![image](https://user-images.githubusercontent.com/80038054/180932549-65aabbc3-aea0-4e44-a350-f02de04df4c9.png)
+
 ### 2. When you Build ```autoninja -C out/debug_x86_android android_apk_and_tests```
 error: code too large  
 solution: try ```gclient sync``` again.
