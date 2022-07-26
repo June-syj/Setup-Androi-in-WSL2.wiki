@@ -27,7 +27,8 @@ solution: try ```gclient sync``` again.
 ![image](https://user-images.githubusercontent.com/80038054/180931701-f9f5ee44-eb1e-4ab2-afd2-a43630c7c34e.png)
 solution:  
 change ```sun.java2d.uiScale.enabled=false``` in idea.properties  
-add ```export GDK_SCALE=0.5``` ``` export GDK_DPI_SCALE=2``` to .bashrc
+add ```export GDK_SCALE=0.5``` ``` export GDK_DPI_SCALE=2``` to .bashrc  
+remember to ```source .bashrc```
 
 ### 4. Xlaunch error
 ![image](https://user-images.githubusercontent.com/80038054/180932133-a2a6a0c7-f384-4161-8dc5-855d2c20449a.png)
