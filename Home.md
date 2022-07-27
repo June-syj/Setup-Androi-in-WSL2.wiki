@@ -46,7 +46,7 @@ https://microsoft.visualstudio.com/Edge/_wiki/wikis/Edge.wiki/72632/WSL2-adb-red
 https://github.com/dorssel/usbipd-win/wiki/WSL-support
 
 ### 6. Build fails in AD
-change the to the right buildtoolversion in ```build.gradle```
+change to the right buildtoolversion in ```build.gradle```
 ![image](https://user-images.githubusercontent.com/80038054/181175854-e2565bee-b966-463f-a379-e8ee60d80028.png)
 add ```android:exported="true"``` in ```AndroidManifest.xml```
 ![image](https://user-images.githubusercontent.com/80038054/181175934-edb72dee-21c6-4ab9-8beb-afedc04731f4.png)
