@@ -6,10 +6,13 @@ https://docs.microsoft.com/en-us/windows/wsl/setup/environment
 ## 3. Use VS Code with WSL
 https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode
 https://code.visualstudio.com/docs/remote/wsl
-## 4.
+## 4. Download Android Studio  
+https://microsoft.visualstudio.com/Edge/_wiki/wikis/Edge.wiki/52/Android
+## 5. Download JDK and adb  
+https://developer.aliyun.com/article/704959
+https://microsoft.visualstudio.com/Edge/_wiki/wikis/Edge.wiki/72130/Use-ADB-in-WSL2-to-install-apk-in-windows-emulator   
 
-
-you may meet some problems as follows:
+**you may meet some problems as follows:**
 ### 1. Setup Goma: ```python goma_ctl.py ensure_start```
 ![image](https://user-images.githubusercontent.com/80038054/180928230-f1bbca98-90ec-4095-a120-7522e998e4a8.png)  
 solution:   
@@ -35,6 +38,18 @@ remember to ```source .bashrc```
 first allow the firewall to reach this app.  
 add ```export WSL_HOST_IP=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null` ```  
  ``` export DISPLAY=${WSL_HOST_IP}:0.0``` to .bashrc
+
+### 5. adb start-server failed
+try these links:  
+https://microsoft.visualstudio.com/Edge/_wiki/wikis/Edge.wiki/72130/Use-ADB-in-WSL2-to-install-apk-in-windows-emulator  
+https://microsoft.visualstudio.com/Edge/_wiki/wikis/Edge.wiki/72632/WSL2-adb-redirect-shortcut  
+https://github.com/dorssel/usbipd-win/wiki/WSL-support
+
+### 6. Build fails in AD
+change the to the right buildtoolversion in ```build.gradle```
+![image](https://user-images.githubusercontent.com/80038054/181175854-e2565bee-b966-463f-a379-e8ee60d80028.png)
+add ```android:exported="true"``` in ```AndroidManifest.xml```
+![image](https://user-images.githubusercontent.com/80038054/181175934-edb72dee-21c6-4ab9-8beb-afedc04731f4.png)
 
 
 
