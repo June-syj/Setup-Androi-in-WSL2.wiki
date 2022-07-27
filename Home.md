@@ -20,7 +20,7 @@ solution:
   ask your manager to help you join the Edge China Security Group: https://idweb.microsoft.com/IdentityManagement/default.aspx  
   if still can not fix this problem, you can add```python $GOMACLIENTDIR/goma_ctl.py ensure_start``` to .bashrc(use code.bashrc can open it in vscode)
 ps: after doing all the things above, you run ```python goma_ctl.py ensure_start``` may still have the same problem, don't worry , only if you success when open ubuntu like this, you can move on to the next step.  
-![image](https://user-images.githubusercontent.com/80038054/180932549-65aabbc3-aea0-4e44-a350-f02de04df4c9.png)
+![image](https://user-images.githubusercontent.com/80038054/181178271-111aff68-b91e-495a-afee-0f939f17b114.png)
 
 ### 2. When you Build ```autoninja -C out/debug_x86_android android_apk_and_tests```
 error: code too large  
